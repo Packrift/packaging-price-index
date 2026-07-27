@@ -1,0 +1,42 @@
+metric,segment,statistic,value,notes
+edition,all,products_analyzed,1196,
+price_per_box_usd,size_class:small,n,329,
+price_per_box_usd,size_class:small,median,0.93,
+price_per_box_usd,size_class:small,p25,0.73,
+price_per_box_usd,size_class:small,p75,1.2,
+price_per_box_usd,size_class:small,per_ft3,4.21,
+price_per_box_usd,size_class:medium,n,388,
+price_per_box_usd,size_class:medium,median,1.76,
+price_per_box_usd,size_class:medium,p25,1.41,
+price_per_box_usd,size_class:medium,p75,2.29,
+price_per_box_usd,size_class:medium,per_ft3,2.0,
+price_per_box_usd,size_class:large,n,241,
+price_per_box_usd,size_class:large,median,3.09,
+price_per_box_usd,size_class:large,p25,2.62,
+price_per_box_usd,size_class:large,p75,4.1,
+price_per_box_usd,size_class:large,per_ft3,1.43,
+price_per_box_usd,size_class:oversize,n,238,
+price_per_box_usd,size_class:oversize,median,5.56,
+price_per_box_usd,size_class:oversize,p25,4.28,
+price_per_box_usd,size_class:oversize,p75,7.71,
+price_per_box_usd,size_class:oversize,per_ft3,1.12,
+price_per_box_usd,common_size:4x4x4,median,0.52,n=3
+price_per_box_usd,common_size:6x6x6,median,0.64,n=3
+price_per_box_usd,common_size:8x8x8,median,0.93,n=3
+price_per_box_usd,common_size:10x10x10,median,1.2,n=3
+price_per_box_usd,common_size:12x12x12,median,1.62,n=4
+price_per_box_usd,common_size:14x14x14,median,2.4,n=3
+price_per_box_usd,common_size:16x16x16,median,2.79,n=3
+price_per_box_usd,common_size:18x18x18,median,3.18,n=2
+price_per_box_usd,common_size:20x20x20,median,4.32,n=2
+price_per_box_usd,common_size:24x24x24,median,6.25,n=3
+price_per_box_usd,common_size:12x9x6,median,1.01,n=2
+price_per_box_usd,common_size:16x12x8,median,1.44,n=1
+price_per_box_usd,common_size:18x12x12,median,2.25,n=3
+price_per_box_usd,common_size:24x18x18,median,4.42,n=3
+freight_ground_usd,zones_0_2_nearby,median_best_carrier,8.31,May 2026 quotes
+freight_ground_usd,zones_8_9_cross_country,median_best_carrier,11.03,May 2026 quotes
+freight_ground_usd,all_zones,median_best_carrier,10.96,"690 quotes, 69 SKUs"
+freight_to_product_ratio,matched_bundles,median,0.48,n=18
+google_market_benchmark,packaging_offers,median_delta_pct,-16.8,n=1000
+google_market_benchmark,packaging_offers,share_below_benchmark_pct,79,n=1000
