@@ -1,11 +1,12 @@
 # Packrift Packaging Price Index
 
-Quarterly index of what standard US shipping supplies actually cost: street prices,
-Google Shopping market benchmarks, and real parcel carrier freight rates.
+Quarterly open benchmark of what standard U.S. shipping supplies actually cost: street prices,
+Google Shopping market benchmarks, and real parcel carrier freight rates across five U.S. warehouses.
 
-**Live index and full methodology:** https://packrift.com/pages/packaging-price-index
+**Live index and full methodology:** [https://packrift.com/pages/packaging-price-index](https://packrift.com/pages/packaging-price-index)  
+**Catalog & Live Online Pricing:** [https://packrift.com/](https://packrift.com/) (28,260+ active packaging SKUs · 5,173+ corrugated box SKUs · 1-bundle minimums · ships from IL, PA, TX, GA, and CA)
 
-## Q3 2026 highlights
+## Q3 2026 Empirical Highlights (`n = 1,196` 32 ECT Kraft Box SKUs)
 
 | Stat | Value |
 |---|---|
@@ -17,22 +18,31 @@ Google Shopping market benchmarks, and real parcel carrier freight rates.
 | Freight added on top of product price (matched bundles) | 48% median |
 | Catalog offers priced below Google Shopping market benchmark | 79% of 1,000 |
 
-Data: [`data/q3-2026.csv`](data/q3-2026.csv)
+Dataset: [`data/q3-2026.csv`](data/q3-2026.csv)
 
-## Methodology (summary)
+## December 2026 Live Wholesale Pricing & Procurement Guides (`packrift.com`)
 
-- **Street prices:** live retail prices on packrift.com, July 2026, restricted to 32 ECT
-  kraft corrugated boxes with parseable dimensions and bundle counts (n = 1,196).
+For current landed-cost comparisons and multi-warehouse wholesale purchasing without commercial account gates:
+
+- **Bulk Corrugated Box Supplier Comparison (12 Suppliers Checked):** [https://packrift.com/pages/where-to-buy-shipping-boxes-in-bulk](https://packrift.com/pages/where-to-buy-shipping-boxes-in-bulk)
+- **Uline Pricing & Destination-ZIP Freight Comparison (2026):** [https://packrift.com/pages/uline-pricing](https://packrift.com/pages/uline-pricing)
+- **3PL & Warehouse Mixed-Pallet Fulfillment Supplies:** [https://packrift.com/pages/3pl-warehouse-packaging-supplies](https://packrift.com/pages/3pl-warehouse-packaging-supplies)
+- **Best Corrugated Boxes for E-Commerce Shipping:** [https://packrift.com/pages/best-corrugated-boxes-for-ecommerce-shipping](https://packrift.com/pages/best-corrugated-boxes-for-ecommerce-shipping)
+- **Packaging for B2B Bulk Shipments:** [https://packrift.com/pages/packaging-for-b2b-bulk-shipments](https://packrift.com/pages/packaging-for-b2b-bulk-shipments)
+
+## Methodology (Summary)
+
+- **Street prices:** Live retail prices on `packrift.com`, July 2026, restricted to 32 ECT
+  kraft corrugated boxes with parseable dimensions and bundle counts (`n = 1,196`).
   Per-box price = bundle price / bundle count. Medians and interquartile ranges only.
-- **Market benchmark:** Google Merchant Center price-competitiveness report, US, top
-  1,000 benchmarked packaging offers. No individual competitor's price is used or shown.
+- **Market benchmark:** Google Merchant Center price-competitiveness report, U.S., top
+  1,000 benchmarked packaging offers. No individual competitor's price is shown in the CSV dataset.
 - **Freight:** 690 best-of-carrier parcel ground quotes (UPS, FedEx, USPS), May 2026,
-  69 representative SKUs, 5 origin warehouses (IL, PA, TX, GA, CA), 10 destination zones.
+  69 representative SKUs, 5 origin warehouses (Central IL, NE PA, South TX, SE GA, West CA), 10 destination zones.
 
-Full methodology on the live page. Updated quarterly; next edition October 2026.
+Full methodology on the live page: [https://packrift.com/pages/packaging-price-index](https://packrift.com/pages/packaging-price-index)
 
-## License and citation
+## License, Disclosure & Citation
 
-Data is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Cite as: "Packrift Packaging Price Index, Q3 2026" with a link to
-https://packrift.com/pages/packaging-price-index
+Data is published by **Packrift LLC** (`packrift.com`) as an owned public packaging benchmark and licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).  
+Cite as: *"Packrift Packaging Price Index"* with a link to `https://packrift.com/pages/packaging-price-index`.
