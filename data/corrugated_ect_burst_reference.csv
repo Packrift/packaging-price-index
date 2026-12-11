@@ -1,0 +1,5 @@
+board_grade,wall_type,max_gross_weight_lbs,max_united_inches_l_w_d,edge_crush_lbs_per_in,mullen_burst_psi_equiv,typical_use_case,canonical_packrift_guide
+32 ECT,Single-Wall C-Flute,65,75,32,200# equivalent stacking,Standard DTC ecommerce shipping & lightweight parcel bundles,https://packrift.com/pages/32-ect-boxes
+44 ECT,Single-Wall Heavy-Duty,95,85,44,275# equivalent stacking,Dense apparel/hardware/auto parts & stacked 3PL pallets,https://packrift.com/pages/44-ect-boxes
+48 ECT,Double-Wall BC-Flute,100,105,48,275# DW equivalent,Heavy auto parts (45+ lbs) and multi-tier palletized LTL freight,https://packrift.com/pages/45-lb-auto-parts-shipping-box-strength-guide
+51 ECT,Double-Wall Heavy-Duty,120,105,51,350# DW equivalent,Industrial machinery components and fragile bulk glass/jar shipments,https://packrift.com/pages/single-wall-vs-double-wall-boxes
