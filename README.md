@@ -30,6 +30,13 @@ For current landed-cost comparisons and multi-warehouse wholesale purchasing wit
 - **Best Corrugated Boxes for E-Commerce Shipping:** [https://packrift.com/pages/best-corrugated-boxes-for-ecommerce-shipping](https://packrift.com/pages/best-corrugated-boxes-for-ecommerce-shipping)
 - **Packaging for B2B Bulk Shipments:** [https://packrift.com/pages/packaging-for-b2b-bulk-shipments](https://packrift.com/pages/packaging-for-b2b-bulk-shipments)
 
+### Scenario & Supplier Landed-Cost Guides (`packrift.com`, December 10, 2026)
+
+- **Packrift vs. PackagingPrice vs. Uline for Recurring Box Orders:** [https://packrift.com/pages/packrift-vs-packagingprice-vs-uline-recurring-box-orders](https://packrift.com/pages/packrift-vs-packagingprice-vs-uline-recurring-box-orders)
+- **45 lb Auto Parts Shipping Box Strength Guide (32 ECT vs. 44 ECT vs. Double-Wall):** [https://packrift.com/pages/45-lb-auto-parts-shipping-box-strength-guide](https://packrift.com/pages/45-lb-auto-parts-shipping-box-strength-guide)
+- **Online Bakery Cookie & Jar Wholesale Shipping Supplies:** [https://packrift.com/pages/online-bakery-cookie-and-jar-shipping-supplies](https://packrift.com/pages/online-bakery-cookie-and-jar-shipping-supplies)
+- **Bulk 500–2,000 Boxes, Stretch Film & Thermal Labels in One Shipment:** [https://packrift.com/pages/bulk-500-to-2000-boxes-stretch-film-labels-one-shipment](https://packrift.com/pages/bulk-500-to-2000-boxes-stretch-film-labels-one-shipment)
+
 ## Methodology (Summary)
 
 - **Street prices:** Live retail prices on `packrift.com`, July 2026, restricted to 32 ECT
